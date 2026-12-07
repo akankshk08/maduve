@@ -1,0 +1,56 @@
+/* The card tucked inside — lifted out after the flap opens */
+.env-card {
+  position: absolute;
+  left: 81px;
+  top: 34px;
+  width: 750px;
+  height: 470px;
+  padding: 22px;
+  background:
+    radial-gradient(ellipse at 30% 20%, #fffdf8 0%, transparent 60%), linear-gradient(160deg, #fbf8f1, #f3ecdf);
+  box-shadow:
+    0 2px 3px rgba(80, 60, 30, 0.08),
+    0 20px 50px rgba(80, 60, 30, 0.18);
+  will-change: transform, opacity;
+}
+
+.env-card__inner {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 18px;
+  height: 100%;
+  border: 2px solid rgba(198, 165, 107, 0.85);
+  outline: 1px solid rgba(198, 165, 107, 0.5);
+  outline-offset: -12px;
+  text-align: center;
+}
+
+.env-card__kicker {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--olive);
+}
+
+.env-card__names {
+  font-family: var(--font-script);
+  font-size: 104px;
+  line-height: 1.15;
+  color: var(--charcoal);
+}
+
+.env-card__names i {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 64px;
+  color: var(--gold-deep);
+}
+
+.env-card__date {
+  font-family: var(--font-serif);
+  font-size: 30px;
+  letter-spacing: 0.3em;
+  color: var(--ink-soft);
+}

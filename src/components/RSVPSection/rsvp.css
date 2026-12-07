@@ -1,0 +1,152 @@
+.rsvp {
+  background: linear-gradient(180deg, var(--ivory) 0%, #f2e9db 100%);
+}
+
+.rsvp__grid {
+  max-width: 66rem;
+  margin: 0 auto;
+  display: grid;
+  gap: clamp(3rem, 9vw, 5rem);
+  align-items: center;
+}
+
+.rsvp__photo {
+  position: relative;
+  margin: 0 auto;
+  width: min(100%, 24rem);
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--beige);
+  box-shadow: 0 40px 80px -40px rgba(60, 45, 20, 0.45);
+}
+
+.rsvp__parallax {
+  position: absolute;
+  inset: -7% 0;
+}
+
+.rsvp__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rsvp__text {
+  display: grid;
+  justify-items: center;
+  gap: 1.4rem;
+  text-align: center;
+}
+
+.rsvp__heart {
+  width: 1.4rem;
+  height: 1.4rem;
+  color: var(--gold);
+  stroke-width: 1.2;
+}
+
+.rsvp__title {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: clamp(2rem, 7.4vw, 3.2rem);
+  line-height: 1.15;
+  max-width: 30rem;
+}
+
+.rsvp__title em {
+  color: var(--gold-deep);
+}
+
+.rsvp__signoff {
+  display: grid;
+  gap: 0.2rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+}
+
+.rsvp__names {
+  font-style: normal;
+  font-size: clamp(2.6rem, 10vw, 3.6rem);
+  color: var(--charcoal);
+}
+
+.rsvp__actions {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+  width: min(100%, 22rem);
+  margin-top: 1rem;
+}
+
+.rsvp__actions .btn,
+.rsvp__actions .cal {
+  width: 100%;
+}
+
+.rsvp__actions .btn {
+  padding-inline: 1rem;
+  white-space: nowrap;
+}
+
+.rsvp__primary {
+  letter-spacing: 0.4em;
+}
+
+@media (min-width: 560px) {
+  .rsvp__actions {
+    grid-template-columns: 1fr 1fr;
+    width: min(100%, 32rem);
+  }
+
+  .rsvp__primary,
+  .rsvp__share {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 900px) {
+  .rsvp__grid {
+    grid-template-columns: 0.85fr 1fr;
+  }
+}
+
+/* ── Add-to-calendar menu ─────────────────────────────── */
+.cal {
+  position: relative;
+}
+
+.cal__menu {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.6rem);
+  z-index: 5;
+  min-width: 15rem;
+  margin: 0;
+  padding: 0.5rem;
+  list-style: none;
+  transform: translateX(-50%);
+  background: #fffdf8;
+  border: 1px solid rgba(198, 165, 107, 0.5);
+  box-shadow: 0 20px 50px -15px rgba(60, 45, 20, 0.35);
+}
+
+.cal__menu a,
+.cal__menu button {
+  display: block;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 0;
+  background: none;
+  font-size: 0.95rem;
+  text-align: left;
+  text-decoration: none;
+  color: var(--charcoal);
+  cursor: pointer;
+}
+
+.cal__menu a:hover,
+.cal__menu button:hover {
+  background: var(--beige);
+}

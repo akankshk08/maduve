@@ -1,0 +1,184 @@
+/* ── RSVP dialog ───────────────────────────────────────── */
+.rsvp-dialog {
+  width: min(100% - 2rem, 30rem);
+  max-height: calc(100svh - 2rem);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--charcoal);
+  overflow: visible;
+}
+
+.rsvp-dialog::backdrop {
+  background: rgba(40, 37, 31, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+.rsvp-dialog[open] {
+  animation: dialog-in 0.6s var(--ease-cinema);
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.98);
+  }
+}
+
+.rsvp-dialog__panel {
+  position: relative;
+  max-height: calc(100svh - 2rem);
+  overflow-y: auto;
+  padding: clamp(2.4rem, 8vw, 3rem) clamp(1.4rem, 6vw, 2.6rem) 2.2rem;
+  background: linear-gradient(165deg, #fdfaf4, #f5eee2);
+  border: 1px solid rgba(198, 165, 107, 0.6);
+  outline: 1px solid rgba(198, 165, 107, 0.3);
+  outline-offset: -8px;
+  text-align: center;
+}
+
+.rsvp-dialog__close {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+
+.rsvp-dialog__close svg {
+  width: 1.2rem;
+  height: 1.2rem;
+  stroke-width: 1.4;
+}
+
+.rsvp-dialog__title {
+  margin: 0.6rem 0 1.6rem;
+  font-family: var(--font-serif);
+  font-weight: 300;
+  font-size: clamp(2rem, 8vw, 2.6rem);
+}
+
+.rsvp-form {
+  display: grid;
+  gap: 1.3rem;
+  text-align: left;
+}
+
+.rsvp-form__field {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.rsvp-form label,
+.rsvp-form legend {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--olive);
+  padding: 0;
+}
+
+.rsvp-form__optional {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-weight: 300;
+}
+
+.rsvp-form input[type='text'],
+.rsvp-form select,
+.rsvp-form textarea {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 0.9rem;
+  border: 1px solid rgba(114, 118, 91, 0.35);
+  border-radius: 2px;
+  background: #fffefa;
+  font: inherit;
+  font-size: 1rem; /* 16px prevents iOS zoom on focus */
+  color: var(--charcoal);
+}
+
+.rsvp-form textarea {
+  resize: vertical;
+}
+
+.rsvp-form input:focus-visible,
+.rsvp-form select:focus-visible,
+.rsvp-form textarea:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 1px;
+}
+
+.rsvp-form [aria-invalid='true'] {
+  border-color: #a5543f;
+}
+
+.rsvp-form__choice {
+  gap: 0.6rem;
+}
+
+.rsvp-form__choice legend {
+  margin-bottom: 0.45rem;
+}
+
+.rsvp-form .rsvp-form__radio {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3rem;
+  padding: 0 1rem;
+  border: 1px solid rgba(114, 118, 91, 0.3);
+  background: #fffefa;
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--charcoal);
+  cursor: pointer;
+}
+
+.rsvp-form__radio:has(input:checked) {
+  border-color: var(--gold);
+  background: #fbf3e3;
+}
+
+.rsvp-form__radio input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--gold-deep);
+}
+
+.rsvp-form__error {
+  font-size: 0.88rem;
+  color: #a5543f;
+}
+
+.rsvp-form__submit {
+  margin-top: 0.4rem;
+  width: 100%;
+}
+
+.rsvp-form__hint {
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.rsvp-form__done {
+  display: grid;
+  gap: 1rem;
+  justify-items: center;
+  font-size: 1.02rem;
+}

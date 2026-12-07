@@ -1,0 +1,64 @@
+.event {
+  display: grid;
+  justify-items: center;
+  gap: 2.2rem;
+  text-align: center;
+}
+
+.event__list {
+  display: grid;
+  justify-items: center;
+  gap: 0.45rem;
+  margin: 0;
+}
+
+.event__list dd {
+  margin: 0;
+}
+
+.event__date {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 5.6vw, 2.1rem);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.event__time {
+  font-size: 0.8rem;
+  font-weight: 400;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+
+.event__rule {
+  width: 1px;
+  height: 2.4rem;
+  margin: 0.9rem 0;
+  background: linear-gradient(to bottom, transparent, var(--gold), transparent);
+}
+
+.event__venue {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.35rem, 4.8vw, 1.75rem);
+}
+
+.event__address {
+  max-width: 22rem;
+  font-size: 0.95rem;
+  color: var(--ink-soft);
+}
+
+.event--light .event__date,
+.event--light .event__venue {
+  color: var(--ivory);
+}
+
+.event--light .event__time {
+  color: var(--gold);
+}
+
+.event--light .event__address {
+  color: rgba(248, 243, 234, 0.72);
+}

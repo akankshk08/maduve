@@ -1,0 +1,140 @@
+.invite {
+  position: relative;
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 4.5rem var(--gutter) 6rem;
+  background: radial-gradient(ellipse 70% 55% at 50% 45%, #fffdf8 0%, transparent 70%), var(--ivory);
+}
+
+.invite__card {
+  position: relative;
+  width: min(100%, 34rem);
+  padding: clamp(5.2rem, 17vw, 6.4rem) clamp(1.6rem, 7vw, 3.6rem);
+  display: grid;
+  justify-items: center;
+  gap: 1.35rem;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 25% 15%, #fffefb 0%, transparent 55%), linear-gradient(165deg, #fcf9f3 0%, #f5eee2 100%);
+  box-shadow:
+    0 1px 2px rgba(80, 60, 30, 0.06),
+    0 30px 80px -20px rgba(80, 60, 30, 0.22);
+}
+
+/* Double gold rule, like foil-pressed stationery */
+.invite__frame {
+  position: absolute;
+  inset: 12px;
+  border: 1px solid rgba(198, 165, 107, 0.9);
+  pointer-events: none;
+}
+
+.invite__frame::after {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(198, 165, 107, 0.45);
+}
+
+.sprig {
+  position: absolute;
+  width: clamp(6.5rem, 30vw, 8.5rem);
+  color: var(--olive);
+  pointer-events: none;
+}
+
+.sprig--tl {
+  top: 26px;
+  left: 24px;
+}
+
+.sprig--br {
+  right: 24px;
+  bottom: 26px;
+  transform: rotate(180deg);
+}
+
+.invite__kicker,
+.invite__lead {
+  font-size: clamp(0.66rem, 2.4vw, 0.76rem);
+  font-weight: 400;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+  color: var(--olive);
+  line-height: 2;
+  max-width: 20rem;
+}
+
+.invite__names {
+  display: grid;
+  justify-items: center;
+  gap: 0.1rem;
+  font-weight: 400;
+  margin: 0.4rem 0;
+}
+
+.invite__name {
+  display: block;
+  font-size: clamp(3.5rem, 15vw, 5.6rem);
+  color: var(--charcoal);
+  padding: 0 0.3em;
+}
+
+.invite__amp {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(1.8rem, 6vw, 2.4rem);
+  color: var(--gold-deep);
+  line-height: 1;
+}
+
+.invite__date {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 4vw, 1.4rem);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+}
+
+.invite__cue {
+  position: absolute;
+  bottom: 1.6rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  justify-items: center;
+  gap: 0.2rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--olive);
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+}
+
+.invite__cue svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  stroke-width: 1.2;
+  animation: cue-drift 2.4s ease-in-out infinite;
+}
+
+@keyframes cue-drift {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(5px);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .invite__cue svg {
+    animation: none;
+  }
+}
