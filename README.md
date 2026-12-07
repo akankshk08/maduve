@@ -54,7 +54,7 @@ Works on **Vercel** or **Netlify** with no extra setup (security headers are in 
 ## Replacing photos
 
 Photos are in `public/assets/`. Each has a full-size file and a smaller copy for phones
-(`-640.webp` for portrait photos, `-960.webp` for the landscape villa photo). If you swap a photo,
+(`-640.webp` for portrait photos, `-960.webp` for the landscape villa photo; the envelope has only one size). If you swap a photo,
 keep the same file name and replace both sizes. The envelope scene slices
 `wedding-envelope.webp` precisely (`src/components/EnvelopeOpening/geometry.js`), so that one
 should not be replaced without re-measuring.
