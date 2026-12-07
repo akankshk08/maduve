@@ -15,6 +15,8 @@ export default defineConfig(({ mode }) => {
   const siteUrl = (env.SITE_URL || '').replace(/\/+$/, '')
 
   return {
+    // Relative URLs so the site works at a domain root, in a sub-folder or on a preview host.
+    base: './',
     plugins: [react(), siteUrlPlugin(siteUrl)],
     preview: { headers: securityHeaders },
     build: {

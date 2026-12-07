@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { gsap, prefersReducedMotion } from '../../lib/motion.js'
+import { asset } from '../../lib/assets.js'
 import { weddingDetails } from '../../config/wedding.js'
 import { formatDotDate } from '../../lib/dates.js'
 import DustParticles from '../ui/DustParticles.jsx'
@@ -7,7 +8,7 @@ import { FLAP_BACK_CLIP, FLAP_CLIP, HINGE, IMAGE, POCKET_CLIP, VIEW } from './ge
 import './envelope.css'
 import './envelope-card.css'
 
-const SRC = '/assets/wedding-envelope.webp'
+const SRC = asset('assets/wedding-envelope.webp')
 
 /**
  * Scene 1 — the sealed envelope. Tapping breaks the seal, lifts the flap,

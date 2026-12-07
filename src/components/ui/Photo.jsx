@@ -1,3 +1,5 @@
+import { asset } from '../../lib/assets.js'
+
 /** Sizes generated next to each photo in public/assets (see README → "Replacing photos"). */
 const SMALL_WIDTH = {
   'couple-villa': 960,
@@ -25,8 +27,8 @@ export default function Photo({
   return (
     <img
       className={className}
-      src={`/assets/${name}.webp`}
-      srcSet={`/assets/${name}-${small}.webp ${small}w, /assets/${name}.webp ${full}w`}
+      src={asset(`assets/${name}.webp`)}
+      srcSet={`${asset(`assets/${name}-${small}.webp`)} ${small}w, ${asset(`assets/${name}.webp`)} ${full}w`}
       sizes={sizes}
       alt={alt}
       width={full}
